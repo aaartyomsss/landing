@@ -1,6 +1,6 @@
 name: Artjom Savin
 role: Software Engineer
-location: Espoo, Finland
+location: Finland
 bio: >-
   Software engineer with a strong interest in backend development, software architecture, design and security.
   I enjoy working on challenging projects, exploring new technologies, applying them in practice and share my learnings with others.
@@ -19,13 +19,13 @@ experience:
     title: Backend Engineer
     dates: 10.2025 – present
     summary: >-
-      Backend features in a large-scale FinTech platform, with a focus on data consistency,
+      Backend development in a large-scale FinTech platform, with a focus on data consistency,
       performance, security and maintainability.
   - company: Nordhealth
     title: Full-Stack Engineer
     dates: 10.2021 – 10.2025
     summary: >-
-      Full-lifecycle feature development on a cloud-based healthcare platform
+      Full-lifecycle development on a cloud-based healthcare platform
       (NextJS, React, PostgreSQL, AWS).
   - company: Infolabs
     title: Full-Stack Developer
