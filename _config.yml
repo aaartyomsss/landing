@@ -1,0 +1,9 @@
+title: Artjom Savin
+description: Software engineer — backend, cloud infrastructure, system design.
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - "*.pdf"
+  - README.md
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }

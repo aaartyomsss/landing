@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% assign cv = site.data.cv %}
+<section class="intro">
+  <h1>{{ cv.name }}</h1>
+  <p class="muted">{{ cv.role }} · {{ cv.location }}</p>
+  <p>{{ cv.bio }}</p>
+  <p class="links">{% for l in cv.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  {% for job in cv.experience %}
+  <div class="entry">
+    <h3>{{ job.title }}, {{ job.company }} <span class="muted">{{ job.dates }}</span></h3>
+    <p>{{ job.summary }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Education</h2>
+  {% for e in cv.education %}
+  <div class="entry">
+    <h3>{{ e.degree }} <span class="muted">{{ e.dates }}</span></h3>
+    <p>{{ e.school }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <p>{{ cv.skills | join: " · " }}</p>
+  <h2>Languages</h2>
+  <p>{{ cv.languages | join: " · " }}</p>
+</section>

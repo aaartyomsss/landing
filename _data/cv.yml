@@ -1,0 +1,41 @@
+name: Artjom Savin
+role: Software Engineer
+location: Espoo, Finland
+bio: >-
+  Software engineer with a strong interest in backend development, software architecture, design and security.
+  I enjoy working on challenging projects, exploring new technologies, applying them in practice and share my learnings with others.
+  
+
+links:
+  - label: Email
+    url: mailto:savin.artjom@outlook.com
+  - label: GitHub
+    url: https://github.com/aaartyomsss
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/artjom-savin-69919218a/
+
+experience:
+  - company: Holvi
+    title: Backend Engineer
+    dates: 10.2025 – present
+    summary: >-
+      Backend features in a large-scale FinTech platform, with a focus on data consistency,
+      performance, security and maintainability.
+  - company: Nordhealth
+    title: Full-Stack Engineer
+    dates: 10.2021 – 10.2025
+    summary: >-
+      Full-lifecycle feature development on a cloud-based healthcare platform
+      (NextJS, React, PostgreSQL, AWS).
+  - company: Infolabs
+    title: Full-Stack Developer
+    dates: 03.2021 – 08.2021
+    summary: Web and mobile apps with Django, React and React Native.
+
+education:
+  - degree: Master's degree, Computer Science (Software Development track)
+    school: University of Helsinki
+    dates: 2023 – exp. 2027
+  - degree: Bachelor of Science, Computer Science
+    school: University of Helsinki
+    dates: 2020 – 2023
